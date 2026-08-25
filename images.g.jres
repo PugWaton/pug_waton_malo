@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcAcAAAAAAABw5+4AAABQ9X53J3f3AADlL3cnBwAAUPV+dyd39wAAAHDn7gAAAAAAcAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "El_gordo"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAFAAAAAAAAUAUAAAAAAABVBQAAAAAAAFV1d0QEAAAAT3R3d3J39wBEf3d3cncHAO4vf39yAAAARH93d3J3BwBPdHd3cnf3AFV1d0QEAAAAVQUAAAAAAABQBQAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "miImagen"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
